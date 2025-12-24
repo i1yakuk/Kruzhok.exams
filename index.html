@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экзамен по информационной безопасности</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <h1>Экзамен по информационной безопасности</h1>
+            </div>
+            <div class="header-controls">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Поиск по вопросам...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                <button id="themeToggle" title="Сменить тему">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контейнер -->
+    <div class="container">
+        <!-- Левое меню с вопросами -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-list"></i> Перечень вопросов</h2>
+                <div class="counter" id="questionCounter">Всего: 39</div>
+            </div>
+            
+            <nav class="questions-nav">
+                <!-- Защита и аутентификация -->
+                <div class="category">
+                    <h3><i class="fas fa-lock"></i> Защита и аутентификация</h3>
+                    <ul>
+                        <li><a href="#q1" class="nav-link"><span class="q-number">1.</span> Защита от вмешательства в процесс функционирования АС посторонних лиц</a></li>
+                        <li><a href="#q2" class="nav-link"><span class="q-number">2.</span> Регистрация действий пользователей</a></li>
+                        <li><a href="#q3" class="nav-link"><span class="q-number">3.</span> Обеспечение аутентификации абонентов</a></li>
+                        <li><a href="#q4" class="nav-link"><span class="q-number">4.</span> Рекомендации по выбору средств защиты информации от НСД</a></li>
+                        <li><a href="#q5" class="nav-link"><span class="q-number">5.</span> Распределение показателей защищенности по классам для АС</a></li>
+                        <li><a href="#q6" class="nav-link"><span class="q-number">6.</span> Требования руководящих документов ФСТЭК к СЗИ</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Средства защиты информации -->
+                <div class="category">
+                    <h3><i class="fas fa-desktop"></i> Средства защиты информации</h3>
+                    <ul>
+                        <li><a href="#q7" class="nav-link"><span class="q-number">7.</span> Аппаратно-программный комплекс СЗИ и аутентификации (DALLAS LOCK)</a></li>
+                        <li><a href="#q8" class="nav-link"><span class="q-number">8.</span> СЗИ «Блокпост-2000» и «Блокхост-сеть»</a></li>
+                        <li><a href="#q9" class="nav-link"><span class="q-number">9.</span> СЗИ НСД «Страж NT»</a></li>
+                        <li><a href="#q10" class="nav-link"><span class="q-number">10.</span> Комплекс ЗИ «Соболь»</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Криптография и аутентификация -->
+                <div class="category">
+                    <h3><i class="fas fa-key"></i> Криптография и аутентификация</h3>
+                    <ul>
+                        <li><a href="#q11" class="nav-link"><span class="q-number">11.</span> Устройства аутентификации на базе смарт-карт и USB-токенов</a></li>
+                        <li><a href="#q12" class="nav-link"><span class="q-number">12.</span> Реализация схем аутентификации</a></li>
+                        <li><a href="#q13" class="nav-link"><span class="q-number">13.</span> Программные средства, реализующие инфраструктуру открытых ключей</a></li>
+                        <li><a href="#q14" class="nav-link"><span class="q-number">14.</span> eToken и Рутокен</a></li>
+                        <li><a href="#q15" class="nav-link"><span class="q-number">15.</span> Алгоритм генерации одноразовых паролей</a></li>
+                        <li><a href="#q16" class="nav-link"><span class="q-number">16.</span> Формирование электронной цифровой подписи</a></li>
+                        <li><a href="#q17" class="nav-link"><span class="q-number">17.</span> Вычисление ключа согласования Диффи-Хеллмана</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Сетевые технологии и МЭ -->
+                <div class="category">
+                    <h3><i class="fas fa-network-wired"></i> Сетевые технологии и МЭ</h3>
+                    <ul>
+                        <li><a href="#q18" class="nav-link"><span class="q-number">18.</span> Разграничение доступа к ресурсам системы</a></li>
+                        <li><a href="#q19" class="nav-link"><span class="q-number">19.</span> Избирательное разграничение доступа</a></li>
+                        <li><a href="#q20" class="nav-link"><span class="q-number">20.</span> Проблемы обеспечения безопасности в компьютерных системах и сетях</a></li>
+                        <li><a href="#q21" class="nav-link"><span class="q-number">21.</span> Типовая корпоративная сеть</a></li>
+                        <li><a href="#q22" class="nav-link"><span class="q-number">22.</span> Уязвимости и их классификация</a></li>
+                        <li><a href="#q23" class="nav-link"><span class="q-number">23.</span> Межсетевые экраны</a></li>
+                        <li><a href="#q24" class="nav-link"><span class="q-number">24.</span> Угрозы, связанные с периметром сети</a></li>
+                        <li><a href="#q25" class="nav-link"><span class="q-number">25.</span> Типы межсетевых экранов</a></li>
+                        <li><a href="#q26" class="nav-link"><span class="q-number">26.</span> Сертификация межсетевых экранов</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Анализ и мониторинг -->
+                <div class="category">
+                    <h3><i class="fas fa-chart-line"></i> Анализ и мониторинг</h3>
+                    <ul>
+                        <li><a href="#q27" class="nav-link"><span class="q-number">27.</span> Анализ почтового и WEB-трафика</a></li>
+                        <li><a href="#q28" class="nav-link"><span class="q-number">28.</span> HTTP-трафик</a></li>
+                        <li><a href="#q29" class="nav-link"><span class="q-number">29.</span> Виртуальные частные сети (VPN)</a></li>
+                        <li><a href="#q30" class="nav-link"><span class="q-number">30.</span> Обнаружение и устранение уязвимостей</a></li>
+                        <li><a href="#q31" class="nav-link"><span class="q-number">31.</span> Архитектура систем управления уязвимостями</a></li>
+                        <li><a href="#q32" class="nav-link"><span class="q-number">32.</span> Особенности сетевых агентов сканирования</a></li>
+                        <li><a href="#q33" class="nav-link"><span class="q-number">33.</span> Специализированный анализ защищенности</a></li>
+                        <li><a href="#q34" class="nav-link"><span class="q-number">34.</span> Обзор средств анализа защищенности</a></li>
+                        <li><a href="#q35" class="nav-link"><span class="q-number">35.</span> Мониторинг событий безопасности</a></li>
+                        <li><a href="#q36" class="nav-link"><span class="q-number">36.</span> Инфраструктура управления журналами событий</a></li>
+                        <li><a href="#q37" class="nav-link"><span class="q-number">37.</span> Категории журналов событий</a></li>
+                        <li><a href="#q38" class="nav-link"><span class="q-number">38.</span> Технология обнаружения атак</a></li>
+                        <li><a href="#q39" class="nav-link"><span class="q-number">39.</span> Классификация систем обнаружения атак</a></li>
+                    </ul>
+                </div>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <button id="expandAll" class="btn-small">
+                    <i class="fas fa-expand"></i> Развернуть все
+                </button>
+                <button id="collapseAll" class="btn-small">
+                    <i class="fas fa-compress"></i> Свернуть все
+                </button>
+            </div>
+        </aside>
+
+        <!-- Основная область с ответами -->
+        <main class="content">
+            <div class="content-header">
+                <h2 id="currentQuestionTitle">Выберите вопрос из списка</h2>
+                <div class="content-controls">
+                    <button id="printBtn" title="Распечатать ответ">
+                        <i class="fas fa-print"></i>
+                    </button>
+                    <button id="copyBtn" title="Скопировать ответ">
+                        <i class="far fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="answers-container">
+                <!-- Здесь будут появляться ответы -->
+                <div class="welcome-message">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Добро пожаловать!</h3>
+                    <p>Выберите вопрос из списка слева, чтобы просмотреть подробный ответ.</p>
+                    <p>Используйте поиск для быстрого нахождения нужной темы.</p>
+                </div>
+            </div>
+            
+            <!-- Навигация между вопросами -->
+            <div class="question-navigation">
+                <button id="prevBtn" class="btn-nav" disabled>
+                    <i class="fas fa-chevron-left"></i> Предыдущий вопрос
+                </button>
+                <div class="nav-info">
+                    <span id="currentQ">0</span> из <span id="totalQ">39</span>
+                </div>
+                <button id="nextBtn" class="btn-nav">
+                    Следующий вопрос <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <!-- Кнопка "Наверх" -->
+            <button id="backToTop" class="back-to-top">
+                <i class="fas fa-arrow-up"></i>
+            </button>
+        </main>
+    </div>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="footer-container">
+            <p>Сайт для подготовки к экзамену по информационной безопасности</p>
+            <p>© <span id="currentYear">2025</span> | Для учебных целей</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
